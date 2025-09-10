@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anuraj's Text Converter</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/cropperjs@1.5.13/dist/cropper.min.css" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="logo-container">
+      <img src="logo.png" alt="Logo" class="logo">
+      <h1>Smart Notes</h1>
+    </div>
+    <button id="theme-toggle">🌙 Dark Mode</button>
+  </header>
+  
+
+  <main>
+    <section class="upload-section">
+      <input type="file" id="imageInput" accept="image/*">
+    </section>
+
+    <section id="preview-section" style="display:none;">
+      <h3>Preview</h3>
+      <div class="img-container">
+        <img id="preview" alt="Preview will appear here">
+      </div>
+      <button id="crop-btn">✂️ Crop & Confirm</button>
+      <button id="extract-btn">📄 Extract Text</button>
+    </section>
+
+    <section class="output-section">
+      <textarea id="outputText" placeholder="Extracted text will appear here..."></textarea>
+      <div class="actions">
+        <button id="copy-btn">📋 Copy</button>
+        <button id="download-btn">⬇️ Download</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@2.1.5/dist/tesseract.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/cropperjs@1.5.13/dist/cropper.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

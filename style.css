@@ -1,0 +1,137 @@
+/* General */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0d0d0d;
+  color: #fbfcfb;
+  margin: 0;
+  padding: 0;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Header layout */
+header {
+  background-color: #1da0d3;
+  color: white;
+  padding: 15px 20px;
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo + Title container */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  height: 100px;  /* adjust size as needed */
+  width: auto;
+  border-radius: 5px; /* optional */
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.6rem;
+}
+
+
+header h1 {
+  margin: 0;
+}
+
+#theme-toggle {
+  background: black;
+  color: #ffffff;
+  border: 1px solid #000000;
+  padding: 5px 10px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Upload Section */
+.upload-section {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Preview */
+#preview-section {
+  text-align: center;
+  margin: 20px auto;
+}
+
+.img-container {
+  display: flex;
+  justify-content: center;
+  margin: 10px;
+  max-width: 90%;
+}
+
+#preview {
+  max-width: 100%;
+  border: 2px solid #52b0eb;
+  border-radius: 8px;
+}
+
+/* Output */
+.output-section {
+  padding: 20px;
+  text-align: center;
+}
+
+textarea {
+  width: 90%;
+  height: 200px;
+  padding: 10px;
+  background: rgb(15, 14, 14);
+  color: #fefdfd;
+  border: 2px solid #4fb8e9;
+  border-radius: 8px;
+  resize: none;
+}
+
+.actions {
+  margin-top: 15px;
+}
+
+button {
+  background: #4aaac7;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #1b455c;
+}
+
+/* Light Mode */
+.light-mode {
+  background-color: #f0f0f0;
+  color: rgb(11, 11, 11);
+}
+
+.light-mode header {
+  background: #40a2de;
+}
+
+.light-mode textarea {
+  background: white;
+  color: black;
+  border: 2px solid #53a4d2;
+}
+
+.light-mode button {
+  background: #53acdf;
+  color: white;
+}
